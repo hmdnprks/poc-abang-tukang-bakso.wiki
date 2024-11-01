@@ -126,9 +126,8 @@ This workflow is triggered by a push event to the  `main`  branch.
 
 **Jobs**
 1. Setup
-    
-It runs the same job with preview deployment
-3. Install Test and Sonar Analysis
+   It runs the same job with preview deployment
+2. Install Test and Sonar Analysis
 
 Installs dependencies, runs tests, and performs a SonarQube analysis for code quality.
 	```
