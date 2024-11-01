@@ -126,8 +126,10 @@ This workflow is triggered by a push event to the  `main`  branch.
 
 **Jobs**
 1. Setup
-    It runs the same job with preview deployment
+    
+It runs the same job with preview deployment
 3. Install Test and Sonar Analysis
+
 Installs dependencies, runs tests, and performs a SonarQube analysis for code quality.
 	```
 	install_test_and_sonar_analysis:
@@ -179,6 +181,7 @@ Installs dependencies, runs tests, and performs a SonarQube analysis for code qu
 	- **Run SonarQube analysis**: Uses the `SonarSource/sonarcloud-github-action` to submit code quality and test coverage reports to SonarCloud.
 	- **Check SonarQube quality gate**: Polls SonarQube's API until it returns a quality gate status. If passed, sets `quality_gate_passed` to true; otherwise, false.
 4. Build and Deploy
+
 Builds and deploys the project to Vercel if the quality gate is passed. It runs on `ubuntu-latest` and depends on the `install_test_and_sonar_analysis` job. It will make the deployment conditional on passing the quality gate.
 	```
 	build_deploy:
