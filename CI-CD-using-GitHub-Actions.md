@@ -14,6 +14,8 @@ This workflow handles the deployment of the application to a preview environment
 This workflow is triggered by a push event to any branch except  `main`.
 
 **Jobs**
+![CleanShot 2024-11-01 at 14 22 29@2x](https://github.com/user-attachments/assets/f4c0b0b5-81e7-477f-ae43-d4647d4a75d1)
+
 1. Setup
 	```
 	  jobs:
@@ -125,6 +127,8 @@ on:
 This workflow is triggered by a push event to the  `main`  branch.
 
 **Jobs**
+![CleanShot 2024-11-01 at 14 21 22@2x](https://github.com/user-attachments/assets/0feac0c6-165d-4d46-b0db-60e69b7ca377)
+
 1. Setup
     It runs the same job with preview deployment
 3. Install Test and Sonar Analysis
